@@ -5,10 +5,10 @@
 **Days/Times:** ////\
 **Instructor:** Mark Baldridge\
 **Email:** mbaldridge@albright.edu\
-**Student Hours:** //// —other times by appointment\
+**Student Hours:** Mon & Friday 10-11:40 AM, Wed. 11:30-12:20 PM —other times by appointment\
 **Office:** 345 Science Hall  
 
-> **PRO-TIP:** _When emailing about the course, use the above address and **always begin the "subject" line with the course name** -then clearly state your reason for writing_
+> **PRO-TIP:** _When emailing your instructor about this or any course, use the above address and **always begin the "subject" line with the course name** -then clearly state your reason for writing_
 
 ------
 
@@ -80,7 +80,7 @@ My evaluation scale looks like this:
 B- begins at 81  
 C- at 71  
 There are _no gradations_ of the D eval, but the range is 60-70**  
-I'm Happy to discuss my grading system, or any particular grade!  
+I'm always happy to discuss my grading system, _or any particular grade!_  
 
 ### Tracking Grades
 Grades will be posted to to the grade book after each Project comes to completion but it's the grades (Midterm and Final) posted on Self Service which are considered the student’s official grades
@@ -115,6 +115,5 @@ Grades will be posted to to the grade book after each Project comes to completio
 Last Incomplete request: May 3\
 FINAL GRADES DUE: May 5\
 Last Q/Non@ Reversal: May 29\
-Last day to resolve "Incomplete": ////
-
+Last day to resolve "Incomplete": Sept. 21
 ------END------
